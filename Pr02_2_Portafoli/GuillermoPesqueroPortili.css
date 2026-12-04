@@ -1,0 +1,155 @@
+* {
+    font-family: 'Courier New', Courier, monospace;
+    color: #30271f;
+}
+
+body {
+    background-color: #f7f3e5;
+    border: 22px solid #1e1e1e;
+    margin: 0;
+    padding: 28px 36px;
+}
+
+header {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: start;
+}
+
+.identitat h1 {
+    font-size: 20px;
+    font-weight: normal;
+    margin: 0 0 5px 0;
+}
+
+.identitat h2 {
+    color: #77716a;
+    font-size: 18px;
+    font-weight: normal;
+    margin: 0;
+}
+
+header nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #b4b8b9;
+    padding: 10px;
+}
+
+header nav a {
+    color: #30271f;
+    font-size: 18px;
+    padding: 10px 13px;
+    text-decoration: none;
+}
+
+header nav a.seleccionat {
+    background-color: #ffffff;
+}
+
+.treballs {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 52px;
+}
+
+.modelatge {
+    width: 42%;
+}
+
+.animacions {
+    width: 51%;
+}
+
+.treballs h2 {
+    color: #858585;
+    font-size: 20px;
+    font-weight: normal;
+    margin: 0 0 16px 0;
+}
+
+.galeria {
+    display: flex;
+    gap: 42px;
+}
+
+.modelatge .galeria img {
+    width: 46%;
+    height: 215px;
+}
+
+.animacio-quadrada {
+    width: 37%;
+    height: 215px;
+}
+
+.animacio-panoramica {
+    width: 58%;
+    height: 215px;
+}
+
+.informacio {
+    margin-top: 220px;
+}
+
+.informacio article {
+    background-color: #b4b8b9;
+    padding: 16px 24px;
+}
+
+.informacio h2 {
+    display: none;
+}
+
+.informacio table {
+    width: 100%;
+}
+
+.informacio td {
+    vertical-align: middle;
+}
+
+.informacio .foto {
+    width: 180px;
+}
+
+.informacio img {
+    width: 145px;
+    height: 145px;
+    background-color: #b69563;
+}
+
+.informacio p {
+    font-size: 20px;
+    line-height: 1.4;
+    text-align: center;
+}
+
+.contacte {
+    margin-top: 16px;
+}
+
+.contacte article {
+    background-color: #b4b8b9;
+    border: 2px solid #168fff;
+    padding: 10px 15px;
+    text-align: center;
+}
+
+.contacte h2 {
+    font-size: 20px;
+    font-weight: normal;
+    margin: 0;
+}
+
+.contacte p {
+    font-size: 16px;
+    margin: 10px;
+}
+
+footer p {
+    color: #77716a;
+    font-size: 14px;
+    text-align: center;
+}
