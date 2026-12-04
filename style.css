@@ -364,3 +364,33 @@ body:has(#blocs:target) .main-nav a[href="#blocs"]::after, body:has(#github:targ
 /* 11 / Contacte: adreça llegible i accessible en pantalles estretes. */
 .contact .contact-email { display: grid; grid-template-columns: minmax(0, 1fr); gap: .25rem; }
 .contact-email a { min-width: 0; overflow-wrap: anywhere; font-weight: 650; }
+
+/* GP: TAULER DE PRACTIQUES INICI */
+/* V3.4 — Una targeta per pràctica, sense filtres ni categories buides. */
+.practice-board { margin-top: clamp(2rem,4vw,3.8rem); }
+.practice-board .section-heading { align-items: end; }
+.practice-bar { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.5rem 1rem; padding:.75rem 1rem; margin-bottom:1rem; border:1px solid var(--line); border-radius:10px; background:var(--panel); color:var(--body); font:600 .75rem/1.5 var(--mono); }
+.practice-bar strong { color:var(--ink); font-size:1rem; }
+.practice-bar > span { color:var(--muted); font-size:.68rem; }
+.practice-grid { gap:clamp(.85rem,1.6vw,1.4rem); }
+.practice-card { scroll-margin-top: 1rem; }
+.practice-card .card-visual { height:clamp(150px,15vw,210px); }
+.practice-card .visual-index { font-size:clamp(2rem,4vw,3.9rem); }
+.practice-card .card-body { padding:clamp(1rem,1.6vw,1.45rem); }
+.practice-card .card-description { margin:.7rem 0 1.15rem; flex:1; }
+.practice-card .practice-open { width:100%; margin-top:auto; justify-content:space-between; }
+.practice-card .practice-footer { justify-content:flex-start; }
+.practice-card:target { border-color:var(--accent); }
+.course-panel.course-summary { margin-block:clamp(1.5rem,3vw,2.6rem); }
+.course-summary .course-meta { grid-template-columns:repeat(4,minmax(0,1fr)); }
+.course-summary .course-meta div:nth-child(n) { border-top:0; border-left:0; padding:.7rem .75rem .65rem 0; }
+.course-summary .course-meta div:nth-child(n+2) { border-left:1px solid var(--line); padding-left:.75rem; }
+@media (max-width:650px) {
+  .practice-card .card-visual { height:165px; }
+  .practice-bar { padding:.7rem .8rem; }
+  .course-summary .course-meta { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .course-summary .course-meta div:nth-child(odd) { border-left:0; padding-left:0; }
+  .course-summary .course-meta div:nth-child(n+3) { border-top:1px solid var(--line); }
+}
+@media print { .practice-bar { display:none; } .course-summary { break-inside:avoid; } }
+/* GP: TAULER DE PRACTIQUES FI */
